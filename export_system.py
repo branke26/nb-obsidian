@@ -21,7 +21,6 @@ VAULT_SYSTEM_FILES = [
     "SYSTEM_MANIFEST.md",
     "Obsidian 系统说明.md",
     "Obsidian 系统维护手册.md",
-    "Obsidian 系统迭代记录.md",
     ".gitignore",
 ]
 

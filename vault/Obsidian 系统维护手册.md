@@ -1,10 +1,10 @@
-> 维护 [[Obsidian 系统说明|这套知识系统]] 时，先核对本次授权与库根 [[AGENTS]]。系统 4 层成分总览见 [[SYSTEM_MANIFEST]]，变更历史见 [[Obsidian 系统迭代记录]]。
+> 维护 [[Obsidian 系统说明|这套知识系统]] 时，先核对本次授权与库根 [[AGENTS]]。系统 4 层成分总览见 [[SYSTEM_MANIFEST]]，变更历史由 Git 记录。
 
 [[#规则与脚本位置|找位置]] · [[#库内托管资产|托管资产]] · [[#确定性 CLI 清单|CLI 清单]] · [[#引用、召回与变更传播|检查与召回]] · [[#Git 与恢复升级|Git 与恢复]]
 
 ## 规则与脚本位置
 
-- **库根**：`AGENTS.md`（全局宪法）、`SYSTEM_MANIFEST.md`（成分清单）、`Obsidian 系统说明.md`（使用指南）、`Obsidian 系统维护手册.md`（本页）、`Obsidian 系统迭代记录.md`（版本与反馈）。`CLAUDE.md` 引用 `AGENTS.md`。
+- **库根**：`AGENTS.md`（全局宪法）、`SYSTEM_MANIFEST.md`（成分清单）、`Obsidian 系统说明.md`（使用指南）、`Obsidian 系统维护手册.md`（本页）。`CLAUDE.md` 引用 `AGENTS.md`。
 - **全局 Skill 真源**：`%USERPROFILE%\.agents\skills\`（`nb-obsidian-save`、`nb-obsidian-capture`、`nb-obsidian-tender`、`nb-precise-naming`）。`%USERPROFILE%\.claude\skills\` 通过同名 Junction 挂载同一份真源。
 - **确定性内核**：`%USERPROFILE%\.agents\skills\nb-obsidian-tender\scripts\` 下的 `vault_ops.py`（只读审计/召回/同步检查）与 `vault_write.py`（硬护栏写入）。外部采集脚本在 `nb-obsidian-save/scripts/`，环境见其 `references/local-env.md`。
 - **Binder 管家目录（可选插拔）**：`%USERPROFILE%\.orca\bots\binder\` 下 `SOUL.md`（职责）、`MEMORY.md`（仅存个人长期偏好与冻结红线）、`skills/binder-ops/`（交接/复用/巡检）、`skills/update-log/`（旧词扫描 `rule_scan.py`）。`.claude/skills` 与 `.agents/skills` 均为指向 `skills/` 的 Junction。

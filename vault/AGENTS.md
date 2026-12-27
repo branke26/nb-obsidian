@@ -14,7 +14,6 @@
 
 - **片段捕获**：用户明确发起、直接与 Binder 讨论或明确 `@Binder` 交办时，`nb-obsidian-capture` 可通过 `vault_write.py treasure-add` 追加 Treasure 非命名条目，或在当年 `YYYY-随记.md` 顶部、`20-Areas/LIF-沟通表达/` 现有抽屉追加。精准命名须经明确授权后由 `nb-precise-naming` 调用 `treasure-add` 追加。普通问答、临时求助、后台巡检与代理自行转交不触发。
 - **外部采集与草稿**：明确交付采集的外部素材调用 `nb-obsidian-save`；明确要求保存讨论或方案可在 `00-Inbox/Raw/` 新建草稿并调用 `vault_write.py raw-add` 登记 `!Index-Raw.md`。仅转写或只整理不入库。AI 产出的原料与草稿一律进 `00-Inbox/Raw/`。
-- **迭代反馈**：用户明确要求记录反馈或已获批实施系统改动时，可向库根 `Obsidian 系统迭代记录.md` 对应节末尾追加；改旧记录须获批。
 
 ## 目录与阅读
 

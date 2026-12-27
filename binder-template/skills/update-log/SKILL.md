@@ -5,7 +5,7 @@ description: 改规则、路径、模板或术语时的变更传播辅助：用 
 
 # 规则变更传播扫描
 
-日常版本记录与外部微调感知已移交 **Git** 与 `vault_ops.py sync-check`，不再运行旧版哈希快照记账（`check.py` 与 `update-baseline.json` 已停用归档）。
+日常版本记录与外部微调感知已移交 **Git** 与 `vault_ops.py sync-check`，本 Skill 只保留改规则时的旧词残留扫描与副本一致性核对。
 
 ## 何时运行
 
@@ -24,4 +24,4 @@ python -B "$env:USERPROFILE\.orca\bots\binder\skills\update-log\rule_scan.py" --
 - Binder 根目录 `*.md` 与 `skills/` 全目录（并核对 `.agents/skills`、`.claude/skills` 是否为 Junction，发现非联接旧副本直接告警）
 - 规则文档提到的全部 `nb-*` Skill 以及 `~/.agents/skills/nb-obsidian-*` 全目录
 
-改动前扫出所有命中放进同一份预览一起改；改后重扫，除 `Obsidian 系统迭代记录.md` 历史行外应无残留（退出码 1 表示有命中）。
+改动前扫出所有命中放进同一份预览一起改；改后重扫应无残留（退出码 1 表示有命中或存在副本漂移）。
