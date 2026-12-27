@@ -33,7 +33,7 @@
 
 ---
 
-## 30 秒看懂系统成分
+## 系统结构
 
 ```mermaid
 flowchart TB
