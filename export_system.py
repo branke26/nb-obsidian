@@ -87,9 +87,12 @@ def write_templates():
         "```\n\n"
         "## 内容列表\n\n"
         "```dataview\n"
-        "LIST\n"
-        'WHERE startswith(file.path, this.file.folder + "/")\n'
-        '  AND !startswith(file.name, "!Index-")\n'
+        "TABLE WITHOUT ID\n"
+        '  file.link AS "笔记",\n'
+        '  choice(file.folder = this.file.folder, "—", replace(file.folder, this.file.folder + "/", "")) AS "子目录",\n'
+        '  join(nonnull(list(type, status, source)), " · ") AS "标注",\n'
+        '  dateformat(file.mtime, "yyyy-MM-dd") AS "更新"\n'
+        'WHERE startswith(file.path, this.file.folder + "/") AND !startswith(file.name, "!Index-")\n'
         "SORT file.mtime DESC\n"
         "```\n\n"
         "## 主题浏览\n\n"
