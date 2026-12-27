@@ -1,0 +1,15 @@
+# Local private backup archives & build noise (NEVER commit or push)
+*.zip
+_local_backups/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+*secret*
+*credential*
+*cookie*
+local-env.md
+MEMORY.md
+.DS_Store
+Thumbs.db

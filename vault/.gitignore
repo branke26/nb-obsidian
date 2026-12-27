@@ -1,0 +1,28 @@
+# Hard-excluded private, archive & app directories
+00-Inbox/BrAn.KE/
+.obsidian/
+.trash/
+40-Archives/
+
+# Secrets, credentials, env & keys
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*secret*
+*credential*
+*password*
+*cookie*
+*api_key*
+*api-key*
+
+# OS, editor & temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
