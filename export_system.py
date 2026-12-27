@@ -20,7 +20,6 @@ VAULT_SYSTEM_FILES = [
     "CLAUDE.md",
     "SYSTEM_MANIFEST.md",
     "Obsidian 系统说明.md",
-    "Obsidian 系统维护手册.md",
     ".gitignore",
 ]
 

@@ -1,4 +1,4 @@
-> **本机现行说明**　系统成分总览见 [[SYSTEM_MANIFEST]] · [[Obsidian 系统维护手册|维护手册]]
+> **本机现行说明**　系统成分总览见 [[SYSTEM_MANIFEST]] · [[AGENTS|全库约定]]
 >
 > [[#常用入口与操作|常用操作]] · [[#文件夹的分工|目录]] · [[#一篇正文的多个入口|整理原则]] · [[#系统整体架构与职责分工|架构图]] · [[#Binder 的职责与交互方式|交给 Binder]]
 
@@ -110,7 +110,7 @@ flowchart TB
 
 ## 系统文档与更新
 
-库根四篇文档单一真源、各司其职：全局边界看 [[AGENTS]]，30 秒看懂系统成分看 [[SYSTEM_MANIFEST]]，日常使用看本页，技术规范与 CLI 命令查 [[Obsidian 系统维护手册]]。
+库根三篇文档各司其职：全局边界看 [[AGENTS]]，30 秒看懂系统成分看 [[SYSTEM_MANIFEST]]，日常使用看本页；CLI 完整参数以脚本 `--help` 为准，安装与恢复见 GitHub 仓库 `README.md`。
 
 版本追踪与备份改由 **Git** 承担：私人笔记库本机 Git 留时光机并驱动 `sync-check` 变更传播；脱敏后的系统骨架、脚本与 Skill 通过 `Branke_Dev\obsidian-system` 同步到 GitHub，方便个人维护与团队共享。
 

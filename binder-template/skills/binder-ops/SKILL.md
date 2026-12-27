@@ -5,7 +5,7 @@ description: Binder 在跨窗口交接、保存整场讨论、主动 recall 复�
 
 # Binder 智能总控操作说明
 
-库根优先取 `$env:OBSIDIAN_VAULT_PATH`，缺省 `%USERPROFILE%\Desktop\Obsidian`。权限边界见库根 `AGENTS.md`，托管表与完整 CLI 见 `Obsidian 系统维护手册.md`（不在此复述）。只聊、只查、不记要求优先。
+库根优先取 `$env:OBSIDIAN_VAULT_PATH`，缺省 `%USERPROFILE%\Desktop\Obsidian`。权限边界见库根 `AGENTS.md`，CLI 完整参数以 `vault_ops.py --help`、`vault_write.py --help` 为准（不在此复述）。只聊、只查、不记要求优先。
 
 ```powershell
 $vault = if ($env:OBSIDIAN_VAULT_PATH) { $env:OBSIDIAN_VAULT_PATH } else { Join-Path $env:USERPROFILE 'Desktop\Obsidian' }

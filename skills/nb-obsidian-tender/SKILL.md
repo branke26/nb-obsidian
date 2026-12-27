@@ -5,7 +5,7 @@ description: 在 Obsidian 查找和对照已有笔记、基于库内材料起草
 
 # 整理已有材料与正式笔记（路由入口）
 
-全局边界与直写例外以库根 `AGENTS.md` 为准；托管表规范与完整 CLI 清单以 `Obsidian 系统维护手册.md` 为准。外部采集交 `nb-obsidian-save`，Treasure 非命名直写追加交 `nb-obsidian-capture`，精准命名交 `nb-precise-naming`。
+全局边界与直写例外以库根 `AGENTS.md` 为准；CLI 完整参数以 `vault_ops.py --help`、`vault_write.py --help` 为准。外部采集交 `nb-obsidian-save`，Treasure 非命名直写追加交 `nb-obsidian-capture`，精准命名交 `nb-precise-naming`。
 
 ## 第 0 步：按场景分流（只读命中参考，跳过其余）
 
