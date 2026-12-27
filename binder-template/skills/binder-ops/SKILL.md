@@ -57,4 +57,4 @@ python -B $ops sync-check --vault $vault --json
 ## 5. 系统反馈与 GitHub 同步
 
 - 主人明确要把系统改进想法留到后续时，记入 `MEMORY.md` 的「挂起与未完事项」（写清对象、原因与重提条件），或直接记为 GitHub Issue；版本演进历史由 Git 提交记录承担。
-- 当规则、脚本或 Skill 升级验收完成后，如需同步个人维护与团队共享仓库（不含具体私人笔记），运行 `Branke_Dev\obsidian-system\export_system.py` 更新脱敏系统包，核对 `git diff` 确认无私人信息后提交推送。
+- 当规则、脚本或 Skill 升级验收完成后，如需同步个人维护与团队共享仓库（不含具体私人笔记），运行 `Branke_Dev\nb-obsidian\export_system.py` 更新脱敏系统包，核对 `git diff` 确认无私人信息后提交推送。

@@ -36,13 +36,13 @@ flowchart TB
 | --- | --- |
 | 在 Obsidian 手改/移动/删除了笔记或 `Raw/` 文件 | 跑 `vault_ops.py sync-check`（或对 Binder 说「我刚微调了库，帮我同步一下」），自动检出 Git 差异、断链、失效导读与 `!Index-Raw` 缺漏，一键预览修齐 |
 | 改了 `AGENTS.md`、目录名、表头或流程术语 | 跑 `vault_ops.py sync-check --term "<旧词>"`，一次性扫出全库规则与全部 Skill 的旧词残留，合并预览同步 |
-| 改了 Skill 或脚本，想备份并共享给团队 | 在 `Branke_Dev\obsidian-system` 运行 `python -B export_system.py`，自动同步脱敏后的系统骨架与 Skill（绝不带私人笔记和个人 `MEMORY.md`），再 `git commit && git push` |
+| 改了 Skill 或脚本，想备份并共享给团队 | 在 `Branke_Dev\nb-obsidian` 运行 `python -B export_system.py`，自动同步脱敏后的系统骨架与 Skill（绝不带私人笔记和个人 `MEMORY.md`），再 `git commit && git push` |
 
 ## 四、Git 与 GitHub 双仓分工
 
 1. **私人笔记库（`Obsidian/` 本地 Git，可按需绑定私有仓库）**：
    - `.gitignore` 硬屏蔽 `00-Inbox/BrAn.KE/`、`.obsidian/`、`.trash/`、临时文件与凭证。
    - 作用：随时回滚的本地时光机 + 给 `sync-check` 提供精确微调 diff。**绝不推到公开仓库。**
-2. **共享系统仓（`Branke_Dev\obsidian-system` → GitHub `branke26/obsidian-system`）**：
+2. **共享系统仓（`Branke_Dev\nb-obsidian` → GitHub `branke26/nb-obsidian`）**：
    - 只包含系统骨架文档、空表模板、脱敏后的 Binder 模板、确定性 CLI、核心 Skill 与导出/恢复脚本。
    - 作用：个人长期版本管理 + 团队直接克隆复用的标准化系统包，完全不含具体私人笔记。
