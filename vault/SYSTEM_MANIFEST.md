@@ -7,7 +7,7 @@
 ```mermaid
 flowchart TB
     L4["第 4 层：可选智能总控（Binder Bot，可插拔）\n自然语言调度 · 主动 recall 联想 · 微调 sync-check 兜底"]
-    L3["第 3 层：薄 Skill 能力层（~/.agents/skills/，脱离 Bot 可独立用）\nnb-obsidian-save · nb-obsidian-capture · nb-precise-naming · nb-obsidian-tender"]
+    L3["第 3 层：Skill 能力层（~/.agents/skills/，脱离 Bot 可独立用）\n核心 2 件：nb-obsidian-capture · nb-obsidian-tender\n选配 4 件：save · precise-naming · outline-distiller · article-relation"]
     L2["第 2 层：确定性代码内核（Python 3.10+，单测覆盖）\nvault_ops.py（diff/links/impact/recall/sync-check）· vault_write.py（硬护栏写入）· assemble.py"]
     L1["第 1 层：数据与规则真源（Obsidian 笔记库 + 本地 Git 时光机）\nAGENTS.md · 00-Inbox/10-Projects/20-Areas/30-MOC · 托管表"]
     L4 --> L3 --> L2 --> L1
@@ -22,10 +22,12 @@ flowchart TB
 | 全局宪法 | `AGENTS.md`（库根） | 禁区红线、目录分工、直写 vs 预览边界、变更传播入口 | 所有 Agent |
 | 成分总览 | `SYSTEM_MANIFEST.md`（本页） | 系统 4 层零件、文件归属、依赖与 GitHub 双仓分工 | 人类 & 新 Agent |
 | 确定性内核 | `~/.agents/skills/nb-obsidian-tender/scripts/` | `vault_ops.py`（只读审计/召回/同步检查）与 `vault_write.py`（硬护栏写入，完整参数见 `--help`） | 所有读写工具 |
-| 外部采集 | `~/.agents/skills/nb-obsidian-save/` | 抖音/链接/音视频/文稿取回、转写、组装落 `Raw/` 并登记 | 采集外部素材 |
-| 片段捕获 | `~/.agents/skills/nb-obsidian-capture/` | Treasure（除命名外）、随记、表达抽屉的收录品味与落点 | 捕获思考/表达 |
-| 精准命名 | `~/.agents/skills/nb-precise-naming/` | 反查领域术语、对比锚词与自造精准词（存词须明确授权） | 找词/存命名 |
-| 整理治理 | `~/.agents/skills/nb-obsidian-tender/` | 起标题、归位、合并三比、导读模板、创建与维护 MOC（按需读 `references/`） | 查库/改题/建图/归位 |
+| 核心 · 片段捕获 | `~/.agents/skills/nb-obsidian-capture/` | Treasure（除命名外）、随记、表达抽屉的收录品味与落点 | 核心：捕获思考 |
+| 核心 · 整理治理 | `~/.agents/skills/nb-obsidian-tender/` | 起标题、归位、合并三比、导读模板、创建与维护 MOC（按需读 `references/`） | 核心：整理与建图 |
+| 选配 · 外部采集 | `~/.agents/skills/nb-obsidian-save/` | 抖音/链接/音视频/文稿取回、转写、组装落 `Raw/` 并登记 | 选配：外部入库 |
+| 选配 · 精准命名 | `~/.agents/skills/nb-precise-naming/` | 反查领域术语、对比锚词与自造精准词（存词须明确授权） | 选配：找精准词 |
+| 选配 · 讨论成稿 | `~/.agents/skills/nb-outline-distiller/` | 将长对话、会议记录或零散材料提炼成独立成稿（只输出文本，不写文件） | 选配：讨论成稿 |
+| 选配 · 关系比对 | `~/.agents/skills/nb-article-relation/` | 2～6 篇笔记/概念的共识、冲突、独有命题与层级分析（建深度 MOC 或合并前用） | 选配：多篇比对 |
 | 管家总控（可选） | `~/.orca/bots/binder/` | **变更传播负责人**；`SOUL.md`（职责）、`MEMORY.md`（个人长期偏好）、`skills/binder-ops`（交接/复用/巡检） | 仅 Binder Bot |
 
 > **联接约定**：`~/.claude/skills/nb-*` 为指向 `~/.agents/skills/nb-*` 的 Junction；`binder/.claude/skills` 与 `binder/.agents/skills` 均为指向 `binder/skills` 的 Junction，确保无旧副本分裂。

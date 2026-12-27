@@ -38,7 +38,7 @@
 ```mermaid
 flowchart TB
     L4["第 4 层：可选智能总控（Binder Bot，可插拔）\n自然语言调度 · 主动 recall 联想 · 变更传播负责人"]
-    L3["第 3 层：4 个薄 Skill（脱离 Bot 可独立运行）\nnb-obsidian-save · nb-obsidian-capture · nb-precise-naming · nb-obsidian-tender"]
+    L3["第 3 层：Skill 能力层（脱离 Bot 可独立运行）\n核心 2 件：nb-obsidian-capture · nb-obsidian-tender\n选配 4 件：save · precise-naming · outline-distiller · article-relation"]
     L2["第 2 层：确定性 Python CLI 内核（单测覆盖）\nvault_ops.py（diff/links/impact/recall/sync-check）· vault_write.py（硬护栏写入）"]
     L1["第 1 层：Obsidian 笔记库 + 本地 Git 时光机\nAGENTS.md · SYSTEM_MANIFEST.md · PARA 目录 · 托管表"]
     L4 --> L3 --> L2 --> L1
@@ -48,7 +48,7 @@ flowchart TB
 | --- | --- | --- |
 | `vault/` | `AGENTS.md`、`CLAUDE.md`、`SYSTEM_MANIFEST.md`、`.gitignore` | 放进你的 Obsidian 库根目录，作为极简全局规则真源（SSOT） |
 | `templates/` | 空 `!Treasure.md`、`!Index-Raw.md`、`!Index-领域模板.md`、`YYYY-随记.md` | 新建知识库时的初始托管资产模板 |
-| `skills/` | `nb-obsidian-tender`、`nb-obsidian-capture`、`nb-obsidian-save`、`nb-precise-naming` | 放入 `~/.agents/skills/`，并通过 Junction 挂载到 `~/.claude/skills/` |
+| `skills/` | **核心 2 件**：`nb-obsidian-capture`（记）、`nb-obsidian-tender`（理）<br>**选配 4 件**：`nb-obsidian-save`（采集）、`nb-precise-naming`（找精准词）、`nb-outline-distiller`（讨论成稿）、`nb-article-relation`（多篇关系分析） | 放入 `~/.agents/skills/`，并通过 Junction 挂载到 `~/.claude/skills/` |
 | `binder-template/` | `SOUL.md`、`MEMORY.template.md`、`skills/binder-ops`、`skills/update-log` | 可选：在 Orca 中配置 Binder 私人知识管家时使用 |
 | `export_system.py` | 脱敏导出与隐私审计脚本 | 维护者从本机同步最新规则与 Skill 到本仓库并校验零隐私泄露 |
 | `install.ps1` | Windows 一键初始化脚本 | 团队成员快速安装 Skill、建 Junction 与拷贝库骨架 |

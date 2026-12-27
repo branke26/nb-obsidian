@@ -22,11 +22,15 @@ VAULT_SYSTEM_FILES = [
     ".gitignore",
 ]
 
-CORE_SKILLS = [
-    "nb-obsidian-tender",
+EXPORT_SKILLS = [
+    # 核心 2 件套
     "nb-obsidian-capture",
+    "nb-obsidian-tender",
+    # 可选增强 4 件套
     "nb-obsidian-save",
     "nb-precise-naming",
+    "nb-outline-distiller",
+    "nb-article-relation",
 ]
 
 EXCLUDE_DIRS = {"__pycache__", ".git", "node_modules", ".pytest_cache", ".venv", "venv", "data", "_legacy"}
@@ -158,10 +162,10 @@ def main():
     # 2. Empty templates
     write_templates()
 
-    # 3. Core skills
+    # 3. Core + optional enhancement skills
     sdir = REPO / "skills"
     clean_dir(sdir)
-    for name in CORE_SKILLS:
+    for name in EXPORT_SKILLS:
         src = SKILLS_SRC / name
         if src.is_dir():
             copy_tree_filtered(src, sdir / name)
