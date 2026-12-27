@@ -21,7 +21,6 @@ flowchart TB
 | --- | --- | --- | --- |
 | 全局宪法 | `AGENTS.md`（库根） | 禁区红线、目录分工、直写 vs 预览边界、变更传播入口 | 所有 Agent |
 | 成分总览 | `SYSTEM_MANIFEST.md`（本页） | 系统 4 层零件、文件归属、依赖与 GitHub 双仓分工 | 人类 & 新 Agent |
-| 使用说明 | `Obsidian 系统说明.md` | 日常交互方式、整理公理、多入口与复用示例 | 人类阅读 |
 | 确定性内核 | `~/.agents/skills/nb-obsidian-tender/scripts/` | `vault_ops.py`（只读审计/召回/同步检查）与 `vault_write.py`（硬护栏写入，完整参数见 `--help`） | 所有读写工具 |
 | 外部采集 | `~/.agents/skills/nb-obsidian-save/` | 抖音/链接/音视频/文稿取回、转写、组装落 `Raw/` 并登记 | 采集外部素材 |
 | 片段捕获 | `~/.agents/skills/nb-obsidian-capture/` | Treasure（除命名外）、随记、表达抽屉的收录品味与落点 | 捕获思考/表达 |

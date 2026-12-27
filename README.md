@@ -18,7 +18,7 @@ flowchart TB
 
 | 目录 | 包含内容 | 用途 |
 | --- | --- | --- |
-| `vault/` | `AGENTS.md`、`SYSTEM_MANIFEST.md`、`Obsidian 系统说明.md`、`.gitignore` | 放进你的 Obsidian 库根目录，作为全局规则真源（SSOT） |
+| `vault/` | `AGENTS.md`、`CLAUDE.md`、`SYSTEM_MANIFEST.md`、`.gitignore` | 放进你的 Obsidian 库根目录，作为极简全局规则真源（SSOT） |
 | `templates/` | 空 `!Treasure.md`、`!Index-Raw.md`、`!Index-领域模板.md`、`YYYY-随记.md` | 新建知识库时的初始托管资产模板 |
 | `skills/` | `nb-obsidian-tender`、`nb-obsidian-capture`、`nb-obsidian-save`、`nb-precise-naming` | 放入 `~/.agents/skills/`，并通过 Junction 挂载到 `~/.claude/skills/` |
 | `binder-template/` | `SOUL.md`、`MEMORY.template.md`、`skills/binder-ops`、`skills/update-log` | 可选：在 Orca 中配置 Binder 私人知识管家时使用 |

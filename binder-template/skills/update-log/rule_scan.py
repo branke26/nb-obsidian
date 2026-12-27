@@ -5,7 +5,7 @@
   python -B rule_scan.py --term "旧词" [--term "旧路径"] [--json]
 
 扫描范围按目录动态发现，不写死单文件：
-- 库根 *.md（含 AGENTS.md、SYSTEM_MANIFEST.md、系统说明等）
+- 库根 *.md（含 AGENTS.md、SYSTEM_MANIFEST.md 等）
 - Binder 目录顶层 *.md 与 skills/ 整棵目录
 - 规则文档（库根 *.md、Binder 顶层 *.md）里提到的所有 nb-* Skill 加上 nb-obsidian-*，每个 Skill 整棵目录（新增子目录、未来新 Skill 自动纳入）
 
