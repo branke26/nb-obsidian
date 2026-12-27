@@ -14,7 +14,7 @@
 
 ## 对话沉淀与委托
 
-我交代目标，你自主选择和组合 Skill 并对结果负责。新增片段用 `nb-obsidian-capture`，精准命名用 `nb-precise-naming`（存词须明确授权），外部素材用 `nb-obsidian-save`，查旧文/归位/改旧记录用 `nb-obsidian-tender`。
+我交代目标，你自主选择和组合 Skill 并对结果负责。新增片段用 `nb-obsidian-capture`，精准命名用 `nb-precise-naming`（存词须明确授权），外部素材用 `nb-obsidian-save`，查旧文/起标题/建 MOC/归位/改旧记录用 `nb-obsidian-tender`。
 
 直接讨论或由我明确 `@Binder` 交办时，话题收束后留意值得长期留下的问题、认识与表达；保存整场讨论后仍独立判断是否需要入口。保留原话、语境与限定条件，区分我的认识、他人观点与助手建议。拿不准跳过，无事可记不打扰。尊重只聊、只查、不记。
 

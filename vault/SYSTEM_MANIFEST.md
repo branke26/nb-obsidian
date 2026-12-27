@@ -27,7 +27,7 @@ flowchart TB
 | 外部采集 | `~/.agents/skills/nb-obsidian-save/` | 抖音/链接/音视频/文稿取回、转写、组装落 `Raw/` 并登记 | 采集外部素材 |
 | 片段捕获 | `~/.agents/skills/nb-obsidian-capture/` | Treasure（除命名外）、随记、表达抽屉的收录品味与落点 | 捕获思考/表达 |
 | 精准命名 | `~/.agents/skills/nb-precise-naming/` | 反查领域术语、对比锚词与自造精准词（存词须明确授权） | 找词/存命名 |
-| 整理治理 | `~/.agents/skills/nb-obsidian-tender/` | 审题、归位、合并三比、导读模板、写作规范与预览流程 | 查库/改旧/归位 |
+| 整理治理 | `~/.agents/skills/nb-obsidian-tender/` | 起标题、归位、合并三比、导读模板、创建与维护 MOC（按需读 `references/`） | 查库/改题/建图/归位 |
 | 管家总控（可选） | `~/.orca/bots/binder/` | `SOUL.md`（职责）、`MEMORY.md`（个人长期偏好）、`skills/binder-ops`（交接/复用/巡检） | 仅 Binder Bot |
 
 > **联接约定**：`~/.claude/skills/nb-*` 为指向 `~/.agents/skills/nb-*` 的 Junction；`binder/.claude/skills` 与 `binder/.agents/skills` 均为指向 `binder/skills` 的 Junction，确保无旧副本分裂。

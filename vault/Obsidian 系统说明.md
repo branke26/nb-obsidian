@@ -95,7 +95,7 @@ flowchart TB
 | Treasure 非命名新条目、随记或表达素材 | `nb-obsidian-capture` | 品味判断后调 `vault_write.py treasure-add` 查重追加，回显编号和类型 |
 | 精准叫法 | `nb-precise-naming` | 明确要存词后调 `vault_write.py treasure-add` 追加命名 |
 | 外部链接、录音、图文或文稿 | `nb-obsidian-save` | 转写组装落 `Raw/` 并由脚本自动登记 `!Index-Raw.md` |
-| 旧文、Treasure 修改撤回、归位与引用 | `nb-obsidian-tender` | 审题与预览，获批后调 `vault_write.py` 安全执行并验收 |
+| 起标题、MOC、旧文、Treasure 修改撤回、归位与引用 | `nb-obsidian-tender` | 审题、建图骨架拍板与预览，获批后调 `vault_write.py` 安全执行并验收 |
 
 ### Binder 的职责与交互方式
 
